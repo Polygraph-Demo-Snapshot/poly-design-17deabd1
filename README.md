@@ -26,3 +26,5 @@ The package is published as `@juristr/tusky-design`.
 ```sh
 npm run build
 ```
+
+Wanderlust
